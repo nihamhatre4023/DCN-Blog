@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DCN – Data Communication & Networking</title>
+
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:#eef1f5;
+    }
+
+    /* HEADER */
+    header{
+        background:url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=60');
+        background-size:cover;
+        background-position:center;
+        padding:80px 20px;
+        text-align:center;
+        color:white;
+        animation:fadeDown 1.5s ease-in-out;
+    }
+
+    header h1{
+        font-size:50px;
+        text-shadow:0 5px 20px rgba(0,0,0,0.5);
+    }
+
+    header p{
+        font-size:22px;
+        opacity:0.9;
+        margin-top:10px;
+    }
+
+    /* CARDS GRID */
+    .topics{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+        gap:25px;
+        padding:40px;
+    }
+
+    /* CARD */
+    .card{
+        background:white;
+        padding:20px;
+        border-radius:20px;
+        box-shadow:0 8px 30px rgba(0,0,0,0.1);
+        transition:0.4s;
+        animation:fadeUp 1s ease-in-out;
+    }
+
+    .card:hover{
+        transform:translateY(-10px);
+        box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .card img{
+        width:100%;
+        border-radius:15px;
+    }
+
+    .card h2{
+        margin-top:15px;
+        font-size:22px;
+    }
+
+    /* FOOTER */
+    footer{
+        background:#1e1e1e;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp{
+        0%{opacity:0; transform:translateY(40px);}
+        100%{opacity:1; transform:translateY(0);}
+    }
+
+    @keyframes fadeDown{
+        0%{opacity:0; transform:translateY(-40px);}
+        100%{opacity:1; transform:translateY(0);}
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Data Communication & Networking</h1>
+    <p>Your Visual Animated Guide</p>
+</header>
+
+<section class="topics">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=60">
+        <h2>Types of Networks</h2>
+        <p>LAN, MAN, WAN, PAN — Different networks based on area.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1581092160562-040e17f2b4c4?auto=format&fit=crop&w=600&q=60">
+        <h2>Network Topology</h2>
+        <p>Star, Bus, Ring, Mesh — How devices are interconnected.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1527430253228-e93688616381?auto=format&fit=crop&w=600&q=60">
+        <h2>OSI Model</h2>
+        <p>The 7-layer framework for network communication.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60">
+        <h2>TCP/IP Model</h2>
+        <p>The practical 4-layer model used on the internet.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 DCN Project | Designed by Student</p>
+</footer>
+
+</body>
+</html>
